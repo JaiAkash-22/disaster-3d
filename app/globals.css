@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{background:radial-gradient(ellipse at top,#2a313b,#0b0e12 70%);color:#c9d1d9;font-family:ui-monospace,Menlo,Consolas,monospace;min-height:100vh}
+.panel{position:relative;background:linear-gradient(145deg,#232932,#181C22 60%,#14181d);border:1px solid #05070a;border-radius:12px;padding:28px 14px 14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -2px 5px rgba(0,0,0,.6),0 14px 30px rgba(0,0,0,.7)}
+.screw{position:absolute;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b8c0cc,#4a5260 60%,#20242b);box-shadow:0 1px 1px #000}
+.screw::after{content:'';position:absolute;left:1px;right:1px;top:4px;height:1.5px;background:#0c0e12;transform:rotate(35deg)}
+.tl{top:7px;left:7px}.tr{top:7px;right:7px}.bl{bottom:7px;left:7px}.br{bottom:7px;right:7px}
+.engrave{position:absolute;top:7px;left:26px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#6f7a88;text-shadow:0 -1px 0 #000,0 1px 0 rgba(255,255,255,.12)}
+.well{background:#06090c;border-radius:7px;box-shadow:inset 0 3px 9px #000,inset 0 0 0 1px #000,0 1px 0 rgba(255,255,255,.1)}
+.crt{position:relative;overflow:hidden}
+.crt::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px)}
+.btn{background:linear-gradient(#4a525e,#2c323b);color:#d7dde5;border:1px solid #0a0c10;border-radius:6px;padding:6px 12px;font-size:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 0 #14171c,0 6px 8px rgba(0,0,0,.6);transition:transform .06s,box-shadow .06s}
+.btn:active,.btn.active{transform:translateY(2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 2px 0 #14171c,0 3px 4px rgba(0,0,0,.6)}
+.btn.active{color:#34f58a;text-shadow:0 0 6px #34f58a}
+.led{display:inline-block;width:12px;height:12px;border-radius:50%;background:#1b1f25;box-shadow:inset 0 1px 2px #000,0 0 0 2px #2c323b}
+.on-g{background:#34f58a;box-shadow:0 0 10px 3px rgba(52,245,138,.55),0 0 0 2px #2c323b}
+.on-a{background:#ffb020;box-shadow:0 0 10px 3px rgba(255,176,32,.55),0 0 0 2px #2c323b}
+.on-r{background:#ff3b30;box-shadow:0 0 12px 4px rgba(255,59,48,.65),0 0 0 2px #2c323b}
+.pulse{animation:pl 1s infinite}@keyframes pl{50%{opacity:.35}}
+.tog{display:flex;align-items:center;gap:8px;font-size:11px;text-align:left}
+.slot{width:22px;height:38px;border-radius:11px;background:#05070a;box-shadow:inset 0 2px 6px #000,0 1px 0 rgba(255,255,255,.12);position:relative;flex:none}
+.lever{position:absolute;left:3px;width:16px;height:18px;border-radius:5px;bottom:3px;background:linear-gradient(90deg,#8e97a3,#e6ebf2,#8e97a3);box-shadow:0 3px 4px rgba(0,0,0,.7);transition:bottom .15s cubic-bezier(.5,1.8,.5,1)}
+.lever.up{bottom:17px}
+.knobwrap{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;touch-action:none}
+.knob{width:62px;height:62px;border-radius:50%;cursor:ns-resize;touch-action:none;background:conic-gradient(from 0deg,#3a414c,#8a94a2,#3a414c,#8a94a2,#3a414c);box-shadow:inset 0 2px 3px rgba(255,255,255,.35),0 6px 10px rgba(0,0,0,.7),0 0 0 4px #0b0d11;position:relative}
+.knob i{position:absolute;left:50%;top:4px;width:4px;height:16px;margin-left:-2px;background:#ffb020;border-radius:2px;box-shadow:0 0 5px #ffb020}
+input[type=range]{accent-color:#ffb020;width:100%}
