@@ -11,7 +11,7 @@ const CLS: Record<string, string> = { Person: '#ff3b30', Vehicle: '#ffb020', Bui
 
 function Rig({ preset, tel }: { preset: Preset; tel: ReturnType<typeof uav> }) {
   const { camera } = useThree();
-  const ctl = useRef<any>(null); // eslint-disable-line @typescript-eslint/no-explicit-any
+  const ctl = useRef<any>(null);
   useEffect(() => {
     const go = (p: V3, tg: V3) => { camera.position.set(...p); if (ctl.current) { ctl.current.target.set(...tg); ctl.current.update(); } };
     if (preset === 'orbit') go([420, 300, 420], [0, 10, 0]);
